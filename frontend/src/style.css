@@ -1,0 +1,150 @@
+:root {
+  /* VITE DEFAULT */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --font: "Plus Jakarta Sans", sans-serif;
+
+  --clr-link: #836839;
+  --clr-white: #f3f3f3;
+  --clr-black: #222;
+  --clr-btn-link: #836839;
+
+  --shadow: #00000015;
+  --border: 0.1rem solid var(--clr-link);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background: var(--clr-white);
+  color: var(--clr-black);
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  font-size: 1.6rem;
+}
+
+.logo img {
+  width: 20rem;
+}
+
+.header {
+  width: 100%;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.6rem;
+  box-shadow: 0 1rem 2rem var(--shadow);
+  border: var(--border);
+  border-radius: 0 0 2rem 2rem;
+}
+
+.header .nav-link {
+  color: var(--clr-link);
+  font-weight: 600;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: var(--border);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.header .nav-link:hover {
+  scale: 0.95;
+  font-weight: 700;
+  background: var(--clr-btn-link);
+  color: var(--clr-white);
+}
+
+/* PHONES CONTAINER */
+#content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+  margin-top: 5rem;
+  padding: 1.6rem;
+  gap: 1rem;
+  place-items: center;
+}
+
+.page-title {
+  color: var(--clr-link);
+  text-align: center;
+  font-weight: 700;
+  font-size: 3rem;
+  margin-top: 3rem;
+}
+
+.card {
+  border: var(--border);
+  color: var(--clr-text);
+  width: 100%;
+  min-height: 30rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem 2rem 1rem;
+  transition: all 0.3s;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 9rem;
+}
+
+.card:hover {
+  transform: translateY(-1rem);
+}
+
+.id-location {
+  color: var(--clr-black);
+  font-weight: 900;
+  opacity: 0.7;
+  align-self: start;
+}
+
+.name-location {
+  text-align: center;
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--clr-text);
+  line-height: 2.4rem;
+  margin-top: -2.5rem;
+}
+
+.id-setor,
+.contact-number,
+.setor {
+  color: var(--clr-text);
+  align-self: start;
+}
+
+.id-setor b,
+.contact-number b,
+.id-location b,
+.setor b {
+  color: var(--clr-link);
+}
