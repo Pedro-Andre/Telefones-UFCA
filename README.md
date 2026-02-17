@@ -1,6 +1,7 @@
 # Diretório de Telefones UFCA
 
 Uma aplicação full-stack que exibe números de telefones da UFCA (Universidade Federal do Cariri) com suporte a paginação. O projeto consiste em uma API backend TypeScript e uma interface frontend moderna.
+<img width="1332" height="639" alt="preview" src="https://github.com/user-attachments/assets/43f936a8-2338-418e-a44f-5228117af95a" />
 
 ## 📋 Estrutura do Projeto
 
