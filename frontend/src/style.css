@@ -96,7 +96,7 @@ p {
   border: var(--border);
   color: var(--clr-text);
   width: 100%;
-  min-height: 30rem;
+  min-height: 32rem;
   border-radius: 1rem;
   display: flex;
   flex-direction: column;
@@ -132,7 +132,8 @@ p {
   font-size: 2rem;
   color: var(--clr-text);
   line-height: 2.4rem;
-  margin-top: -2.5rem;
+  margin-block: 1.5rem;
+  text-overflow: clip;
 }
 
 .id-setor,
@@ -147,4 +148,57 @@ p {
 .id-location b,
 .setor b {
   color: var(--clr-link);
+}
+
+.copy-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: var(--clr-black);
+  color: var(--clr-white);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.copy-btn:hover {
+  background: var(--clr-btn-link);
+}
+
+.pagination {
+  display: flex;
+  height: 7rem;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 3rem;
+}
+
+.pagination button {
+  padding: 1rem;
+  cursor: pointer;
+  color: var(--clr-link);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: var(--border);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.pagination button:hover {
+  font-weight: 700;
+  background: var(--clr-btn-link);
+  color: var(--clr-white);
+}
+
+#page-info {
+  font-size: 1.6rem;
+}
+
+@media (max-width: 500px) {
+  .header {
+    justify-content: center;
+    gap: 1rem;
+  }
 }
